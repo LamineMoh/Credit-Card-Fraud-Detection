@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Data
+data/creditcard.csv
+03_data_preparation/*.csv
+# Environments
+venv/
+.env
