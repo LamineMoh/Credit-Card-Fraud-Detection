@@ -12,6 +12,12 @@ Model Comparison: Logistic Regression, Random Forest, XGBoost, Isolation Forest 
 
 Key Metrics: Recall, Precision, ROC-AUC, Confusion Matrix, Business Cost Analysis.
 
+4.Data Source
+
+**Note on Data:** Due to GitHub's file size limits and Kaggle's terms of service, the raw datasets are not hosted in this repository. 
+* **Dataset Link:** [Kaggle - WSDM: KKBox's Churn Prediction Challenge](https://www.kaggle.com/c/kkbox-churn-prediction-challenge/data)
+* **Manual Access:** Datasets can be downloaded from the link above or provided upon request for academic or recruitment review.
+
 
 ## 🚀 Final Results & Business Impact
 
